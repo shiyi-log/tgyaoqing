@@ -1,8 +1,8 @@
+import os
 # 配置文件，用于你的Telegram机器人
 
 # Telegram Bot API令牌（从BotFather那里获取）
-REDACTED_TELEGRAM_BOT_TOKEN
-
+BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 # 你的机器人的用户名
 BOT_USERNAME = 'MTot'
 
